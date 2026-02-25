@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        background-color: lightblue;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin: 0;
+    }
+
+    h2 {
+        color: crimson;
+        margin-top: 20px;
+    }
+
+    h3 {
+        color: purple;
+        display: inline;
+    }
+
+    a {
+        text-decoration: none;
+        color: darkblue;
+        font-weight: bold;
+        padding: 5px 10px;
+    }
+
+    a:hover {
+        color: red;
+    }
+
+    form {
+        background-color: white;
+        width: 60%;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+    }
+
+    input, select {
+        padding: 5px;
+        border-radius: 5px;
+        border: 1px solid gray;
+    }
+
+    button {
+        background-color: crimson;
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: darkred;
+    }
+
+    hr {
+        width: 80%;
+        border: 1px solid gray;
+    }
+
+    img {
+        margin: 15px;
+        border-radius: 10px;
+    }
+</style>
+</head>
+
+<body bgcolor="lightblue">   
+<h2 style="color:crimson;">Register</h2>
+<hr>
+<a href="home.html">Home</a> |
+<a href="register.html">Register</a> |
+<a href="about.html">About</a> |
+<hr>
+
+<form>
+<p>
+    <h2>    
+Name: <input style="background-color:azure;" type="text"><br><br>
+Email: <input style="background-color:azure;" type="email"><br><br>
+phone :<input style="background-color:azure;" type="tel" pattern="[0-9]{10}" required><br><br>
+</p>
+
+Event:
+<select required>
+<option value="">Select</option>
+<option>Workshop</option>
+<option>Seminar</option>
+</select>
+
+<p>
+Gender:
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</h2>
+</p>
+
+<p>
+<input type="checkbox" required>  
+<h3 style="color:purple;"> I agree to terms </h3>
+</p>
+
+<button>Submit</button>
+</form>
+
+<hr><hr>
+
+<center>
+<img src="data:image/jpeg;base64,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...
+</center>
+
+</body>
+</html>
